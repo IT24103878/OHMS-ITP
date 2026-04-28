@@ -9,6 +9,7 @@ const Prescriptions = () => {
     const [loading, setLoading] = useState(true);
     const [searchTerm, setSearchTerm] = useState('');
 
+    // add prescription status (active, completed) and filter by it
     useEffect(() => {
         const fetchPrescriptions = async () => {
             if (!user?.id) return;
